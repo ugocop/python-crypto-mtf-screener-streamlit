@@ -6,14 +6,17 @@ from screener.config import load_config
 from screener.universe import select_universe
 
 
-def _symbol(symbol, base, quote="USDT", status="TRADING", spot=True):
-    return {
+def _symbol(symbol, base, quote="USDT", status="TRADING", spot=True, equity=False):
+    row = {
         "symbol": symbol,
         "status": status,
         "baseAsset": base,
         "quoteAsset": quote,
         "isSpotTradingAllowed": spot,
     }
+    if equity:
+        row["permissionSets"] = [["SPOT", "TRD_GRP_261"]]
+    return row
 
 
 def test_universe_keeps_valid_usdt_pairs_sorted_by_quote_volume():
@@ -59,3 +62,31 @@ def test_universe_keeps_valid_usdt_pairs_sorted_by_quote_volume():
     assert "ETHDOWNUSDT" not in set(wider["symbol"])
     assert "XRPUSDT" not in set(wider["symbol"])
     assert "BNBBTC" not in set(wider["symbol"])
+
+
+def test_tokenized_equities_are_excluded_and_coins_ending_in_b_stay():
+    config = load_config()
+    exchange = {
+        "symbols": [
+            _symbol("NVDABUSDT", "NVDAB", equity=True),
+            _symbol("TSLABUSDT", "TSLAB", equity=True),
+            _symbol("BTCUSDT", "BTC"),
+            _symbol("BNBUSDT", "BNB"),
+            _symbol("ARBUSDT", "ARB"),
+            _symbol("SHIBUSDT", "SHIB"),
+        ]
+    }
+    tickers = [
+        {"symbol": "NVDABUSDT", "quoteVolume": "5000"},
+        {"symbol": "TSLABUSDT", "quoteVolume": "4000"},
+        {"symbol": "BTCUSDT", "quoteVolume": "300"},
+        {"symbol": "BNBUSDT", "quoteVolume": "200"},
+        {"symbol": "ARBUSDT", "quoteVolume": "100"},
+        {"symbol": "SHIBUSDT", "quoteVolume": "50"},
+    ]
+    picked = select_universe(exchange, tickers, config)
+    symbols = picked["symbol"].tolist()
+    assert symbols == ["BTCUSDT", "BNBUSDT", "ARBUSDT", "SHIBUSDT"]
+    assert "NVDABUSDT" not in symbols
+    assert "TSLABUSDT" not in symbols
+    assert len(picked) == 4

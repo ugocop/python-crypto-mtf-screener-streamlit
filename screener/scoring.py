@@ -109,12 +109,24 @@ def score_symbol(flags: dict, config: Config) -> dict:
     }
 
 
-def alert_grades(config: Config) -> set[str]:
-    if config.alert_min_grade == "A":
-        return {"A"}
-    if config.alert_min_grade == "B":
-        return {"A", "B"}
-    return {"A", "B", "C"}
+_GRADE_RANK = {"A": 3, "B": 2, "C": 1}
+
+
+def qualifies_for_alert(scored: dict, config: Config) -> bool:
+    """Shown side meets alert_rule. Grades on the table are unchanged.
+
+    require_pullback means the EMA50 pullback scored on 1h or 15m (or both)
+    for the side that is shown.
+    """
+    if scored.get("side") not in ("long", "short"):
+        return False
+    grade = scored.get("grade") or ""
+    if _GRADE_RANK.get(grade, 0) < _GRADE_RANK.get(config.alert_min_grade, 0):
+        return False
+    if config.alert_require_pullback:
+        if scored.get("pullback_1h") != "yes" and scored.get("pullback_15m") != "yes":
+            return False
+    return True
 
 
 def rank_results(frame: pd.DataFrame) -> pd.DataFrame:

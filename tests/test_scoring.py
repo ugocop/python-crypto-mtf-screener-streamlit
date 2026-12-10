@@ -3,7 +3,7 @@
 import pandas as pd
 
 from screener.config import load_config
-from screener.scoring import grade_for, rank_results, score_symbol
+from screener.scoring import grade_for, qualifies_for_alert, rank_results, score_symbol
 
 
 def _flags(**overrides):
@@ -114,6 +114,40 @@ def test_grade_boundaries_75_55_35():
     below = score_symbol(_flags(trend_1d="bull", pullback_long_15m=True), config)
     assert below["long_score"] == 30
     assert below["grade"] == ""
+
+
+def test_alert_rule_requires_grade_a_and_a_pullback():
+    config = load_config()
+    assert config.alert_min_grade == "A"
+    assert config.alert_require_pullback is True
+
+    no_pullback_flags = _flags(
+        trend_1d="bull",
+        trend_4h="bull",
+        rsi_band_1h=True,
+        rsi_band_15m=True,
+        volume_spike_1h=True,
+        volume_spike_15m=True,
+    )
+    no_pullback = score_symbol(no_pullback_flags, config)
+    assert no_pullback["grade"] == "A"
+    assert no_pullback["long_score"] == 75
+    assert qualifies_for_alert(no_pullback, config) is False
+
+    with_1h = score_symbol({**no_pullback_flags, "pullback_long_1h": True}, config)
+    assert with_1h["grade"] == "A"
+    assert with_1h["pullback_1h"] == "yes"
+    assert qualifies_for_alert(with_1h, config) is True
+
+    with_15m = score_symbol({**no_pullback_flags, "pullback_long_15m": True}, config)
+    assert with_15m["grade"] == "A"
+    assert with_15m["pullback_15m"] == "yes"
+    assert qualifies_for_alert(with_15m, config) is True
+
+    grade_b = score_symbol(_flags(trend_1d="bull", trend_4h="bull", pullback_long_1h=True), config)
+    assert grade_b["grade"] == "B"
+    assert grade_b["pullback_1h"] == "yes"
+    assert qualifies_for_alert(grade_b, config) is False
 
 
 def test_rank_order_grade_then_score_then_volume_then_symbol():

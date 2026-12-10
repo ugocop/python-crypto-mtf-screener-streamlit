@@ -1,125 +1,45 @@
-Screenshot method: headless Chromium (Playwright) captured streamlit run app.py on the committed snapshot. Images 03 and 04 are Pillow renders of the real CLI text below and of outputs/alerts.log. No drawn market data.
+Screenshot method: headless Chromium (Playwright) captured streamlit run app.py on the committed snapshot. The chart legend sits below the plot. Image 03 is a Pillow render of the first two alerts in outputs/alerts.log plus the duplicate lines from the second CLI scan. Image 04 is a tight Pillow render of pytest -q only. The full CLI text is below.
 
 ===== python -m screener scan --reset-alerts =====
-alert LINKUSDT SHORT grade A score 85
-alert ADAUSDT SHORT grade A score 85
-alert AVAXUSDT SHORT grade A score 85
-alert ICPUSDT SHORT grade A score 85
-alert BTCUSDT SHORT grade A score 80
-alert XRPUSDT SHORT grade A score 80
-alert BNBUSDT SHORT grade A score 80
-alert DOGEUSDT SHORT grade A score 80
-alert UNIUSDT SHORT grade A score 80
-alert WLDUSDT SHORT grade A score 80
-alert HBARUSDT SHORT grade A score 80
-alert ONDOUSDT SHORT grade A score 80
-alert ETHUSDT SHORT grade A score 75
-alert ENAUSDT SHORT grade A score 75
-alert PEPEUSDT SHORT grade A score 75
-alert SUIUSDT SHORT grade A score 75
-alert TAOUSDT SHORT grade A score 75
+alert PEPEUSDT SHORT grade A score 90
+alert WLDUSDT SHORT grade A score 90
+alert TIAUSDT SHORT grade A score 90
+alert ICPUSDT SHORT grade A score 90
+alert SUIUSDT SHORT grade A score 80
+alert QNTUSDT SHORT grade A score 80
+alert FILUSDT SHORT grade A score 80
+alert CAKEUSDT SHORT grade A score 80
+alert ZECUSDT SHORT grade A score 75
 alert TRUMPUSDT SHORT grade A score 75
-alert INJUSDT SHORT grade A score 75
-alert SAPIENUSDT SHORT grade A score 75
-alert DOTUSDT SHORT grade A score 75
-alert PENGUUSDT SHORT grade A score 75
-alert POLUSDT SHORT grade A score 75
-alert XAUTUSDT SHORT grade B score 70
-alert PAXGUSDT SHORT grade B score 70
-alert PUMPUSDT SHORT grade B score 70
-alert CKBUSDT LONG grade B score 70
-alert ZAMAUSDT SHORT grade B score 70
-alert WBTCUSDT SHORT grade B score 70
-alert SOLUSDT SHORT grade B score 65
-alert LTCUSDT SHORT grade B score 65
-alert AAVEUSDT SHORT grade B score 65
-alert API3USDT SHORT grade B score 65
-alert QNTUSDT SHORT grade B score 65
-alert NOMUSDT SHORT grade B score 65
-alert TIAUSDT SHORT grade B score 65
-alert FILUSDT SHORT grade B score 65
-alert ZECUSDT SHORT grade B score 60
-alert EDENUSDT LONG grade B score 60
-alert TRXUSDT SHORT grade B score 60
-alert XLMUSDT SHORT grade B score 60
-alert APEUSDT SHORT grade B score 60
-alert BCHUSDT SHORT grade B score 60
-alert XPLUSDT SHORT grade B score 60
-alert ZROUSDT SHORT grade B score 60
-alert SYNUSDT SHORT grade B score 60
-alert ARBUSDT SHORT grade B score 60
-alert RENDERUSDT SHORT grade B score 60
-alert UUSDT LONG grade B score 55
-alert STRKUSDT LONG grade B score 55
-alert 1000CHEEMSUSDT SHORT grade B score 55
-alert ASTERUSDT SHORT grade B score 55
-alert LAUSDT SHORT grade B score 55
-alert NMRUSDT SHORT grade B score 55
-Scan 2026-12-10 15:15 UTC source=snapshot symbols=100 scanned=71 insufficient=29
-Grades long A=0 B=5 C=11 none=55 | short A=23 B=27 C=13 none=8
-Alerts new=54 duplicate=0 sent=0
+alert CKBUSDT LONG grade A score 75
+alert RENDERUSDT SHORT grade A score 75
+alert RADUSDT SHORT grade A score 75
+alert JUPUSDT SHORT grade A score 75
+Scan 2026-12-10 16:30 UTC source=snapshot symbols=100 scanned=91 insufficient=9
+Grades long A=1 B=3 C=16 none=71 | short A=13 B=40 C=29 none=9
+Alerts new=14 duplicate=0 sent=0
 Wrote /workspace/outputs/scan_results.csv
 
 ===== python -m screener scan =====
-duplicate skipped: LINKUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: ADAUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: AVAXUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: ICPUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: BTCUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: XRPUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: BNBUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: DOGEUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: UNIUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: WLDUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: HBARUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: ONDOUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: ETHUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: ENAUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: PEPEUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: SUIUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: TAOUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: TRUMPUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: INJUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: SAPIENUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: DOTUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: PENGUUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: POLUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: XAUTUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: PAXGUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: PUMPUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: CKBUSDT | long | 2026-12-10T15:00:00+00:00
-duplicate skipped: ZAMAUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: WBTCUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: SOLUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: LTCUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: AAVEUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: API3USDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: QNTUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: NOMUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: TIAUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: FILUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: ZECUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: EDENUSDT | long | 2026-12-10T15:00:00+00:00
-duplicate skipped: TRXUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: XLMUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: APEUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: BCHUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: XPLUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: ZROUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: SYNUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: ARBUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: RENDERUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: UUSDT | long | 2026-12-10T15:00:00+00:00
-duplicate skipped: STRKUSDT | long | 2026-12-10T15:00:00+00:00
-duplicate skipped: 1000CHEEMSUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: ASTERUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: LAUSDT | short | 2026-12-10T15:00:00+00:00
-duplicate skipped: NMRUSDT | short | 2026-12-10T15:00:00+00:00
-Scan 2026-12-10 15:15 UTC source=snapshot symbols=100 scanned=71 insufficient=29
-Grades long A=0 B=5 C=11 none=55 | short A=23 B=27 C=13 none=8
-Alerts new=0 duplicate=54 sent=0
+duplicate skipped: PEPEUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: WLDUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: TIAUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: ICPUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: SUIUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: QNTUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: FILUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: CAKEUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: ZECUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: TRUMPUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: CKBUSDT | long | 2026-12-10T16:15:00+00:00
+duplicate skipped: RENDERUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: RADUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: JUPUSDT | short | 2026-12-10T16:15:00+00:00
+Scan 2026-12-10 16:30 UTC source=snapshot symbols=100 scanned=91 insufficient=9
+Grades long A=1 B=3 C=16 none=71 | short A=13 B=40 C=29 none=9
+Alerts new=0 duplicate=14 sent=0
 Wrote /workspace/outputs/scan_results.csv
 
 ===== pytest -q =====
-................................                                         [100%]
-32 passed in 2.10s
+....................................                                     [100%]
+36 passed in 2.99s

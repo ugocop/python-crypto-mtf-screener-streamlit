@@ -52,5 +52,14 @@ weights:
 grade_a_min: 75
 grade_b_min: 55
 grade_c_min: 35
-alert_min_grade: B
+# Alert only when the shown side is at least this grade and, if require_pullback
+# is true, the EMA50 pullback scored on 1h or 15m (or both).
+alert_rule:
+  min_grade: A
+  require_pullback: true
+# Binance tokenized equities (NVDAB, TSLAB, and the other stock/ETF tokens)
+# carry this permission group in exchangeInfo permissionSets. Coins whose
+# ticker merely ends in B (BNB, ARB, SHIB) do not, and stay in the universe.
+tokenized_equity_permissions:
+  - TRD_GRP_261
 output_dir: outputs

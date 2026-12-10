@@ -145,6 +145,26 @@ def _json_ready(value):
     return value
 
 
+def peek_alert_counts(candidates: list[dict], output_dir: str | Path) -> dict:
+    """Count new versus already-alerted keys without writing logs or state."""
+    state_path = Path(output_dir) / "alert_state.json"
+    keys = _load_state(state_path) if state_path.is_file() else set()
+    new = 0
+    duplicate = 0
+    for alert in candidates:
+        key = setup_key(alert["symbol"], alert["side"], alert["bar_open_time_15m"])
+        if key in keys:
+            duplicate += 1
+        else:
+            new += 1
+    return {
+        "alerts_new": new,
+        "alerts_duplicate": duplicate,
+        "alerts_sent": 0,
+        "messages": [],
+    }
+
+
 def process_alerts(
     candidates: list[dict],
     output_dir: str | Path,

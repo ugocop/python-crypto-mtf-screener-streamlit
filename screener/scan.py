@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas as pd
 
 from screener import DISPLAY_COLUMNS, RESULT_COLUMNS, TIMEFRAMES
-from screener.alerts import process_alerts
+from screener.alerts import peek_alert_counts, process_alerts
 from screener.binance import BinanceClient
 from screener.conditions import evaluate_symbol
 from screener.config import Config
@@ -25,7 +25,7 @@ from screener.data import (
     parse_time,
     prepare_klines,
 )
-from screener.scoring import alert_grades, rank_results, score_symbol
+from screener.scoring import qualifies_for_alert, rank_results, score_symbol
 from screener.snapshot import fetch_market
 
 
@@ -199,12 +199,13 @@ def run_scan(
             results[column] = None
     results = results.loc[:, list(RESULT_COLUMNS)]
 
-    allowed = alert_grades(config)
     candidates = []
     for row in results.itertuples(index=False):
-        if row.status != "ok" or row.side not in ("long", "short") or row.grade not in allowed:
+        if row.status != "ok" or row.symbol not in details:
             continue
         info = details[row.symbol]
+        if not qualifies_for_alert(info["scored"], config):
+            continue
         flags = info["flags"]
         scored = info["scored"]
         candidates.append(
@@ -256,7 +257,6 @@ def run_scan(
         token = None
         chat_id = None
 
-    alert_stats = {"alerts_new": 0, "alerts_duplicate": 0, "alerts_sent": 0, "messages": []}
     if write_outputs:
         alert_stats = process_alerts(
             candidates,
@@ -267,6 +267,8 @@ def run_scan(
             sender=sender,
             reset=reset_alerts,
         )
+    else:
+        alert_stats = peek_alert_counts(candidates, out_dir)
 
     insufficient = int((results["status"] == "insufficient_history").sum())
     summary = {

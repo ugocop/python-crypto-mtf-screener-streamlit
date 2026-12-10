@@ -207,6 +207,10 @@ def write_snapshot(universe: pd.DataFrame, klines: dict[str, pd.DataFrame], meta
             + ". A base is excluded only when it ends with one of these and the remaining prefix "
             + "is itself a base asset with a USDT spot pair (BTCUP is excluded, JUP and SYRUP are kept).",
             "- Non-TRADING symbols, non-USDT quotes, and symbols that are not spot-enabled are excluded.",
+            "- Tokenized equities: symbols whose exchangeInfo permissionSets include "
+            + (", ".join(config.tokenized_equity_permissions) or "(none)")
+            + ". This is Binance's marker for stock and ETF tokens such as NVDAB and TSLAB. "
+            + "A base is not removed only because its ticker ends in B, so BNB, ARB, and SHIB stay.",
             "",
             "## Endpoints",
             "",

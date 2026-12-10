@@ -79,7 +79,13 @@ with st.sidebar:
 need_scan = run_clicked or "payload" not in st.session_state
 if need_scan:
     try:
-        payload = run_scan(config, source=source, as_of=as_of.strip() or None, send=False)
+        payload = run_scan(
+            config,
+            source=source,
+            as_of=as_of.strip() or None,
+            send=False,
+            write_outputs=False,
+        )
     except (ConfigError, DataError, BinanceError, ValueError) as exc:
         st.error(str(exc))
         st.stop()
@@ -91,7 +97,7 @@ st.caption(
     f"Scan {format_scan_time(payload.scan_time)} · source {payload.source} · "
     f"{payload.summary['symbols_total']} symbols · "
     f"{payload.summary['symbols_scanned']} scored · "
-    f"alerts new {payload.summary['alerts_new']}"
+    f"{payload.summary['alerts_new']} new, {payload.summary['alerts_duplicate']} already alerted"
 )
 
 view = filter_view(payload.results, side=side, minimum_grade=minimum_grade, search=search)
@@ -100,7 +106,7 @@ st.caption(
     f"Showing {len(view)} of {len(payload.results)}. "
     "Filters change this view only. Grades: A green, B amber, C grey."
 )
-st.dataframe(_style(view), hide_index=True, height=640, use_container_width=True)
+st.dataframe(_style(view), hide_index=True, height=520, use_container_width=True)
 st.download_button(
     "Download CSV",
     data=view.to_csv(index=False),

@@ -20,6 +20,30 @@ def spot_allowed(symbol: dict) -> bool:
     return False
 
 
+def permission_groups(symbol: dict) -> set[str]:
+    groups: set[str] = set()
+    for group in symbol.get("permissionSets") or []:
+        if isinstance(group, (list, tuple)):
+            groups.update(str(item) for item in group)
+    permissions = symbol.get("permissions") or []
+    if isinstance(permissions, list):
+        groups.update(item for item in permissions if isinstance(item, str))
+    return groups
+
+
+def is_tokenized_equity(symbol: dict, markers: list[str]) -> bool:
+    """True when exchangeInfo marks the symbol as a tokenized equity.
+
+    Binance puts TRD_GRP_261 on the stock and ETF tokens (NVDAB, TSLAB, ...).
+    A ticker that only ends in B is not enough: BNB, ARB, and SHIB do not
+    carry that permission and stay in the universe.
+    """
+    if not markers:
+        return False
+    groups = permission_groups(symbol)
+    return any(marker in groups for marker in markers)
+
+
 def is_leveraged_token(base: str, suffixes: list[str], usdt_bases: set[str]) -> bool:
     """Exclude BASE+UP/DOWN/BULL/BEAR only when the prefix itself has a USDT spot pair.
 
@@ -79,6 +103,8 @@ def select_universe(exchange_info: dict, tickers, config: Config) -> pd.DataFram
         if base in stable:
             continue
         if is_leveraged_token(base, config.leveraged_suffixes, usdt_bases):
+            continue
+        if is_tokenized_equity(info, config.tokenized_equity_permissions):
             continue
         rows.append(
             {

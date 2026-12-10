@@ -113,6 +113,28 @@ def test_no_lookahead_when_later_bars_are_removed(market, config, tmp_path):
     pd.testing.assert_frame_equal(full.results.reset_index(drop=True), cut.results.reset_index(drop=True))
 
 
+def test_write_outputs_false_leaves_alert_files_unchanged(market, config, tmp_path):
+    universe, klines = market
+    log_path = tmp_path / "alerts.log"
+    state_path = tmp_path / "alert_state.json"
+    log_path.write_text("sentinel-log\n", encoding="utf-8")
+    state_path.write_text('{"keys": ["sentinel"]}\n', encoding="utf-8")
+    before_log = log_path.read_bytes()
+    before_state = state_path.read_bytes()
+    run_scan(
+        config,
+        source="snapshot",
+        universe=universe,
+        klines=klines,
+        output_dir=tmp_path,
+        write_outputs=False,
+    )
+    assert log_path.read_bytes() == before_log
+    assert state_path.read_bytes() == before_state
+    assert not (tmp_path / "scan_results.csv").exists()
+    assert not (tmp_path / "alerts.jsonl").exists()
+
+
 def test_snapshot_scans_are_deterministic_and_order_independent(market, config, tmp_path):
     universe, klines = market
     first = tmp_path / "first"

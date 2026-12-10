@@ -36,6 +36,23 @@ def test_dashboard_loads_and_grade_filter_reduces_rows():
         assert set(filtered["grade"].dropna().unique()).issubset({"A"})
 
 
+def test_page_load_does_not_rewrite_alert_files():
+    from streamlit.testing.v1 import AppTest
+
+    log_path = REPO_ROOT / "outputs" / "alerts.log"
+    state_path = REPO_ROOT / "outputs" / "alert_state.json"
+    before_log = log_path.read_bytes()
+    before_state = state_path.read_bytes()
+    app = AppTest.from_file(str(REPO_ROOT / "app.py"), default_timeout=180)
+    app.run(timeout=180)
+    if app.exception:
+        raise AssertionError(app.exception[0].value)
+    assert log_path.read_bytes() == before_log
+    assert state_path.read_bytes() == before_state
+    captions = [element.value for element in app.caption]
+    assert any("already alerted" in text for text in captions)
+
+
 def Path_universe():
     config = load_config()
     from pathlib import Path

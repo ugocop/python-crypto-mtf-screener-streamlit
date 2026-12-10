@@ -37,6 +37,8 @@ class Config:
     grade_b_min: float
     grade_c_min: float
     alert_min_grade: str
+    alert_require_pullback: bool
+    tokenized_equity_permissions: list[str]
     output_dir: str
 
 
@@ -142,9 +144,26 @@ def load_config(path: str | Path | None = None) -> Config:
             f"got {grade_a}, {grade_b}, {grade_c}"
         )
 
-    alert_min_grade = need("alert_min_grade")
+    if "alert_min_grade" in raw and "alert_rule" not in raw:
+        raise ConfigError("alert_min_grade was replaced by alert_rule: {min_grade, require_pullback}")
+    alert_rule = need("alert_rule")
+    if not isinstance(alert_rule, dict):
+        raise ConfigError("alert_rule must be a mapping with min_grade and require_pullback")
+    alert_min_grade = alert_rule.get("min_grade")
     if alert_min_grade not in ("A", "B", "C"):
-        raise ConfigError(f"alert_min_grade must be A, B, or C, got {alert_min_grade!r}")
+        raise ConfigError(f"alert_rule.min_grade must be A, B, or C, got {alert_min_grade!r}")
+    require_pullback = alert_rule.get("require_pullback")
+    if not isinstance(require_pullback, bool):
+        raise ConfigError(
+            f"alert_rule.require_pullback must be true or false, got {require_pullback!r}"
+        )
+    equity_permissions = raw.get("tokenized_equity_permissions", [])
+    if equity_permissions is None:
+        equity_permissions = []
+    if not isinstance(equity_permissions, list) or not all(
+        isinstance(item, str) and item for item in equity_permissions
+    ):
+        raise ConfigError("tokenized_equity_permissions must be a list of strings")
 
     return Config(
         source=source,
@@ -168,5 +187,7 @@ def load_config(path: str | Path | None = None) -> Config:
         grade_b_min=grade_b,
         grade_c_min=grade_c,
         alert_min_grade=alert_min_grade,
+        alert_require_pullback=require_pullback,
+        tokenized_equity_permissions=list(equity_permissions),
         output_dir=_abs(str(need("output_dir"))),
     )

@@ -167,11 +167,17 @@ def build_symbol_chart(
         fig.add_vline(x=scan_time, line_dash="dash", line_color="#546e7a", row=2, col=1)
 
     fig.update_layout(
-        title=f"{symbol} {timeframe} — last {len(view)} closed bars",
+        title={"text": f"{symbol} {timeframe} — last {len(view)} closed bars", "x": 0, "xanchor": "left"},
         template="plotly_white",
-        height=720,
-        margin={"l": 48, "r": 24, "t": 64, "b": 40},
-        legend={"orientation": "h", "yanchor": "bottom", "y": 1.02, "x": 0},
+        height=760,
+        margin={"l": 56, "r": 24, "t": 48, "b": 110},
+        legend={
+            "orientation": "h",
+            "yanchor": "top",
+            "y": -0.18,
+            "x": 0,
+            "xanchor": "left",
+        },
         xaxis_rangeslider_visible=False,
         bargap=0.15,
     )

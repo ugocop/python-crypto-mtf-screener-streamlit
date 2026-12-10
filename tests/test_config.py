@@ -12,7 +12,9 @@ def test_valid_config_weights_and_grades():
     assert config.universe_size == 100
     assert abs(sum(config.weights.values()) - 100) < 1e-9
     assert config.grade_a_min > config.grade_b_min > config.grade_c_min
-    assert config.alert_min_grade == "B"
+    assert config.alert_min_grade == "A"
+    assert config.alert_require_pullback is True
+    assert "TRD_GRP_261" in config.tokenized_equity_permissions
 
 
 def test_invalid_weights_write_nothing(tmp_path, capsys):
