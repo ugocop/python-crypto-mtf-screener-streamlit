@@ -1,0 +1,45 @@
+Screenshot method: headless Chromium (Playwright) captured streamlit run app.py on the committed snapshot. The chart legend sits below the plot. Image 03 is a Pillow render of the first two alerts in outputs/alerts.log plus the duplicate lines from the second CLI scan. Image 04 is a tight Pillow render of pytest -q only. The full CLI text is below.
+
+===== python -m screener scan --reset-alerts =====
+alert PEPEUSDT SHORT grade A score 90
+alert WLDUSDT SHORT grade A score 90
+alert TIAUSDT SHORT grade A score 90
+alert ICPUSDT SHORT grade A score 90
+alert SUIUSDT SHORT grade A score 80
+alert QNTUSDT SHORT grade A score 80
+alert FILUSDT SHORT grade A score 80
+alert CAKEUSDT SHORT grade A score 80
+alert ZECUSDT SHORT grade A score 75
+alert TRUMPUSDT SHORT grade A score 75
+alert CKBUSDT LONG grade A score 75
+alert RENDERUSDT SHORT grade A score 75
+alert RADUSDT SHORT grade A score 75
+alert JUPUSDT SHORT grade A score 75
+Scan 2026-12-10 16:30 UTC source=snapshot symbols=100 scanned=91 insufficient=9
+Grades long A=1 B=3 C=16 none=71 | short A=13 B=40 C=29 none=9
+Alerts new=14 duplicate=0 sent=0
+Wrote /workspace/outputs/scan_results.csv
+
+===== python -m screener scan =====
+duplicate skipped: PEPEUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: WLDUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: TIAUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: ICPUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: SUIUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: QNTUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: FILUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: CAKEUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: ZECUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: TRUMPUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: CKBUSDT | long | 2026-12-10T16:15:00+00:00
+duplicate skipped: RENDERUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: RADUSDT | short | 2026-12-10T16:15:00+00:00
+duplicate skipped: JUPUSDT | short | 2026-12-10T16:15:00+00:00
+Scan 2026-12-10 16:30 UTC source=snapshot symbols=100 scanned=91 insufficient=9
+Grades long A=1 B=3 C=16 none=71 | short A=13 B=40 C=29 none=9
+Alerts new=0 duplicate=14 sent=0
+Wrote /workspace/outputs/scan_results.csv
+
+===== pytest -q =====
+....................................                                     [100%]
+36 passed in 2.99s

@@ -1,0 +1,140 @@
+[Screener] PEPEUSDT SHORT grade A score 90
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: yes
+1h RSI14: 45.0 (band) | 15m RSI14: 42.1 (band)
+1h volume: 3.0x median | 15m volume: 0.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] WLDUSDT SHORT grade A score 90
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 47.6 (band) | 15m RSI14: 55.7 (band)
+1h volume: 3.9x median | 15m volume: 1.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] TIAUSDT SHORT grade A score 90
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: yes
+1h RSI14: 49.8 (band) | 15m RSI14: 46.7 (band)
+1h volume: 0.8x median | 15m volume: 2.1x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] ICPUSDT SHORT grade A score 90
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: yes
+1h RSI14: 50.3 (band) | 15m RSI14: 45.5 (band)
+1h volume: 1.8x median | 15m volume: 0.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] SUIUSDT SHORT grade A score 80
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 43.6 (band) | 15m RSI14: 42.8 (band)
+1h volume: 1.5x median | 15m volume: 0.9x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] QNTUSDT SHORT grade A score 80
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: yes
+1h RSI14: 45.8 (band) | 15m RSI14: 46.9 (band)
+1h volume: 0.9x median | 15m volume: 0.6x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] FILUSDT SHORT grade A score 80
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 45.5 (band) | 15m RSI14: 43.7 (band)
+1h volume: 1.6x median | 15m volume: 0.3x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] CAKEUSDT SHORT grade A score 80
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 44.6 (band) | 15m RSI14: 48.1 (band)
+1h volume: 2.1x median | 15m volume: 0.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] ZECUSDT SHORT grade A score 75
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 41.7 (band) | 15m RSI14: 37.9 (outside)
+1h volume: 1.8x median | 15m volume: 0.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] TRUMPUSDT SHORT grade A score 75
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: yes
+1h RSI14: 49.5 (band) | 15m RSI14: 40.7 (band)
+1h volume: 1.4x median | 15m volume: 6.5x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] CKBUSDT LONG grade A score 75
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bull | 4h trend: bull
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 57.0 (band) | 15m RSI14: 78.1 (outside)
+1h volume: 1.0x median | 15m volume: 7.1x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] RENDERUSDT SHORT grade A score 75
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 44.1 (band) | 15m RSI14: 33.3 (outside)
+1h volume: 1.2x median | 15m volume: 3.3x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] RADUSDT SHORT grade A score 75
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: yes
+1h RSI14: 55.3 (band) | 15m RSI14: 48.0 (band)
+1h volume: 12.7x median | 15m volume: 0.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] JUPUSDT SHORT grade A score 75
+Scan 2026-12-10 16:30 UTC | 15m bar closed 16:30 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: yes
+1h RSI14: 42.3 (band) | 15m RSI14: 51.2 (band)
+1h volume: 1.1x median | 15m volume: 2.7x median
+Alert-only coding sample. Not trading advice.
+
+duplicate skipped: PEPEUSDT | short | 2026-12-10T16:15:00+00:00
+
+duplicate skipped: WLDUSDT | short | 2026-12-10T16:15:00+00:00
+
+duplicate skipped: TIAUSDT | short | 2026-12-10T16:15:00+00:00
+
+duplicate skipped: ICPUSDT | short | 2026-12-10T16:15:00+00:00
+
+duplicate skipped: SUIUSDT | short | 2026-12-10T16:15:00+00:00
+
+duplicate skipped: QNTUSDT | short | 2026-12-10T16:15:00+00:00
+
+duplicate skipped: FILUSDT | short | 2026-12-10T16:15:00+00:00
+
+duplicate skipped: CAKEUSDT | short | 2026-12-10T16:15:00+00:00
+
+duplicate skipped: ZECUSDT | short | 2026-12-10T16:15:00+00:00
+
+duplicate skipped: TRUMPUSDT | short | 2026-12-10T16:15:00+00:00
+
+duplicate skipped: CKBUSDT | long | 2026-12-10T16:15:00+00:00
+
+duplicate skipped: RENDERUSDT | short | 2026-12-10T16:15:00+00:00
+
+duplicate skipped: RADUSDT | short | 2026-12-10T16:15:00+00:00
+
+duplicate skipped: JUPUSDT | short | 2026-12-10T16:15:00+00:00
+
