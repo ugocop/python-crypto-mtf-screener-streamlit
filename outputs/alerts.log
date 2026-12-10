@@ -1,0 +1,540 @@
+[Screener] LINKUSDT SHORT grade A score 85
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 43.8 (band) | 15m RSI14: 35.9 (outside)
+1h volume: 2.1x median | 15m volume: 3.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] ADAUSDT SHORT grade A score 85
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 43.6 (band) | 15m RSI14: 35.0 (outside)
+1h volume: 2.1x median | 15m volume: 3.5x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] AVAXUSDT SHORT grade A score 85
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 42.7 (band) | 15m RSI14: 35.9 (outside)
+1h volume: 5.4x median | 15m volume: 3.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] ICPUSDT SHORT grade A score 85
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: yes
+1h RSI14: 55.3 (band) | 15m RSI14: 44.5 (band)
+1h volume: 2.1x median | 15m volume: 2.2x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] BTCUSDT SHORT grade A score 80
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 39.3 (outside) | 15m RSI14: 40.9 (band)
+1h volume: 1.5x median | 15m volume: 3.2x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] XRPUSDT SHORT grade A score 80
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 47.4 (band) | 15m RSI14: 43.5 (band)
+1h volume: 1.2x median | 15m volume: 2.8x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] BNBUSDT SHORT grade A score 80
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 44.3 (band) | 15m RSI14: 43.3 (band)
+1h volume: 0.9x median | 15m volume: 2.6x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] DOGEUSDT SHORT grade A score 80
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 43.0 (band) | 15m RSI14: 41.0 (band)
+1h volume: 1.0x median | 15m volume: 3.3x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] UNIUSDT SHORT grade A score 80
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 48.8 (band) | 15m RSI14: 40.7 (band)
+1h volume: 1.1x median | 15m volume: 3.2x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] WLDUSDT SHORT grade A score 80
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 46.9 (band) | 15m RSI14: 41.0 (band)
+1h volume: 1.2x median | 15m volume: 5.2x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] HBARUSDT SHORT grade A score 80
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 48.0 (band) | 15m RSI14: 45.3 (band)
+1h volume: 0.7x median | 15m volume: 1.6x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] ONDOUSDT SHORT grade A score 80
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 48.7 (band) | 15m RSI14: 43.1 (band)
+1h volume: 1.1x median | 15m volume: 2.1x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] ETHUSDT SHORT grade A score 75
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 45.0 (band) | 15m RSI14: 38.2 (outside)
+1h volume: 1.1x median | 15m volume: 3.6x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] ENAUSDT SHORT grade A score 75
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: yes
+1h RSI14: 48.4 (band) | 15m RSI14: 45.9 (band)
+1h volume: 1.4x median | 15m volume: 2.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] PEPEUSDT SHORT grade A score 75
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 54.0 (band) | 15m RSI14: 48.3 (band)
+1h volume: 2.3x median | 15m volume: 6.5x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] SUIUSDT SHORT grade A score 75
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: yes
+1h RSI14: 51.2 (band) | 15m RSI14: 49.3 (band)
+1h volume: 1.3x median | 15m volume: 2.5x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] TAOUSDT SHORT grade A score 75
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 46.5 (band) | 15m RSI14: 38.9 (outside)
+1h volume: 1.2x median | 15m volume: 1.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] TRUMPUSDT SHORT grade A score 75
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 46.8 (band) | 15m RSI14: 37.8 (outside)
+1h volume: 0.7x median | 15m volume: 3.8x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] INJUSDT SHORT grade A score 75
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 47.2 (band) | 15m RSI14: 39.8 (outside)
+1h volume: 0.7x median | 15m volume: 2.1x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] SAPIENUSDT SHORT grade A score 75
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: yes
+1h RSI14: 54.9 (band) | 15m RSI14: 44.8 (band)
+1h volume: 1.8x median | 15m volume: 0.4x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] DOTUSDT SHORT grade A score 75
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: yes
+1h RSI14: 53.3 (band) | 15m RSI14: 45.9 (band)
+1h volume: 1.3x median | 15m volume: 1.8x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] PENGUUSDT SHORT grade A score 75
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 46.2 (band) | 15m RSI14: 39.1 (outside)
+1h volume: 1.1x median | 15m volume: 6.3x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] POLUSDT SHORT grade A score 75
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 46.8 (band) | 15m RSI14: 39.7 (outside)
+1h volume: 0.8x median | 15m volume: 1.5x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] XAUTUSDT SHORT grade B score 70
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bull
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 45.6 (band) | 15m RSI14: 40.1 (band)
+1h volume: 3.1x median | 15m volume: 1.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] PAXGUSDT SHORT grade B score 70
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: neutral
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 45.3 (band) | 15m RSI14: 40.5 (band)
+1h volume: 2.5x median | 15m volume: 5.6x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] PUMPUSDT SHORT grade B score 70
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 54.0 (band) | 15m RSI14: 39.8 (outside)
+1h volume: 2.0x median | 15m volume: 6.3x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] CKBUSDT LONG grade B score 70
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bull | 4h trend: bull
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 52.3 (band) | 15m RSI14: 63.9 (outside)
+1h volume: 1.5x median | 15m volume: 2.6x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] ZAMAUSDT SHORT grade B score 70
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 40.6 (band) | 15m RSI14: 39.1 (outside)
+1h volume: 3.2x median | 15m volume: 1.6x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] WBTCUSDT SHORT grade B score 70
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 39.9 (outside) | 15m RSI14: 42.9 (band)
+1h volume: 1.1x median | 15m volume: 12.5x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] SOLUSDT SHORT grade B score 65
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: yes | 15m EMA50 pullback: no
+1h RSI14: 39.5 (outside) | 15m RSI14: 38.8 (outside)
+1h volume: 1.5x median | 15m volume: 3.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] LTCUSDT SHORT grade B score 65
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 49.6 (band) | 15m RSI14: 52.3 (band)
+1h volume: 1.4x median | 15m volume: 6.3x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] AAVEUSDT SHORT grade B score 65
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 59.7 (band) | 15m RSI14: 52.5 (band)
+1h volume: 1.5x median | 15m volume: 1.1x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] API3USDT SHORT grade B score 65
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 51.7 (band) | 15m RSI14: 44.1 (band)
+1h volume: 6.6x median | 15m volume: 0.3x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] QNTUSDT SHORT grade B score 65
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 52.1 (band) | 15m RSI14: 50.8 (band)
+1h volume: 1.3x median | 15m volume: 1.6x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] NOMUSDT SHORT grade B score 65
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 44.5 (band) | 15m RSI14: 44.9 (band)
+1h volume: 2.4x median | 15m volume: 0.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] TIAUSDT SHORT grade B score 65
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 56.1 (band) | 15m RSI14: 58.4 (band)
+1h volume: 1.0x median | 15m volume: 1.8x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] FILUSDT SHORT grade B score 65
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 51.1 (band) | 15m RSI14: 43.4 (band)
+1h volume: 0.7x median | 15m volume: 2.4x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] ZECUSDT SHORT grade B score 60
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 51.3 (band) | 15m RSI14: 39.9 (outside)
+1h volume: 1.4x median | 15m volume: 3.0x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] EDENUSDT LONG grade B score 60
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bull | 4h trend: bull
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 51.1 (band) | 15m RSI14: 36.1 (outside)
+1h volume: 1.1x median | 15m volume: 1.8x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] TRXUSDT SHORT grade B score 60
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 51.7 (band) | 15m RSI14: 36.4 (outside)
+1h volume: 1.2x median | 15m volume: 7.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] XLMUSDT SHORT grade B score 60
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 35.5 (outside) | 15m RSI14: 33.2 (outside)
+1h volume: 3.1x median | 15m volume: 2.4x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] APEUSDT SHORT grade B score 60
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 72.7 (outside) | 15m RSI14: 80.0 (outside)
+1h volume: 3.2x median | 15m volume: 3.8x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] BCHUSDT SHORT grade B score 60
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 41.4 (band) | 15m RSI14: 36.9 (outside)
+1h volume: 0.9x median | 15m volume: 3.9x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] XPLUSDT SHORT grade B score 60
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 40.7 (band) | 15m RSI14: 38.9 (outside)
+1h volume: 0.6x median | 15m volume: 2.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] ZROUSDT SHORT grade B score 60
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 49.0 (band) | 15m RSI14: 38.5 (outside)
+1h volume: 0.5x median | 15m volume: 3.4x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] SYNUSDT SHORT grade B score 60
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 81.5 (outside) | 15m RSI14: 63.9 (outside)
+1h volume: 449.9x median | 15m volume: 835.4x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] ARBUSDT SHORT grade B score 60
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 42.1 (band) | 15m RSI14: 36.0 (outside)
+1h volume: 0.9x median | 15m volume: 5.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] RENDERUSDT SHORT grade B score 60
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 48.2 (band) | 15m RSI14: 38.2 (outside)
+1h volume: 0.9x median | 15m volume: 2.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] UUSDT LONG grade B score 55
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: neutral | 4h trend: bull
+1h EMA50 pullback: no | 15m EMA50 pullback: yes
+1h RSI14: 56.8 (band) | 15m RSI14: 54.9 (band)
+1h volume: 0.5x median | 15m volume: 3.5x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] STRKUSDT LONG grade B score 55
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: neutral | 4h trend: bull
+1h EMA50 pullback: no | 15m EMA50 pullback: yes
+1h RSI14: 42.0 (band) | 15m RSI14: 57.0 (band)
+1h volume: 1.1x median | 15m volume: 1.6x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] 1000CHEEMSUSDT SHORT grade B score 55
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: yes
+1h RSI14: 35.9 (outside) | 15m RSI14: 56.4 (band)
+1h volume: 0.7x median | 15m volume: 0.7x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] ASTERUSDT SHORT grade B score 55
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 55.1 (band) | 15m RSI14: 50.5 (band)
+1h volume: 0.6x median | 15m volume: 1.4x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] LAUSDT SHORT grade B score 55
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 50.6 (band) | 15m RSI14: 44.2 (band)
+1h volume: 0.8x median | 15m volume: 0.8x median
+Alert-only coding sample. Not trading advice.
+
+[Screener] NMRUSDT SHORT grade B score 55
+Scan 2026-12-10 15:15 UTC | 15m bar closed 15:15 UTC
+1D trend: bear | 4h trend: bear
+1h EMA50 pullback: no | 15m EMA50 pullback: no
+1h RSI14: 56.1 (band) | 15m RSI14: 55.2 (band)
+1h volume: 0.9x median | 15m volume: 0.8x median
+Alert-only coding sample. Not trading advice.
+
+duplicate skipped: LINKUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: ADAUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: AVAXUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: ICPUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: BTCUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: XRPUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: BNBUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: DOGEUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: UNIUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: WLDUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: HBARUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: ONDOUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: ETHUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: ENAUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: PEPEUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: SUIUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: TAOUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: TRUMPUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: INJUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: SAPIENUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: DOTUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: PENGUUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: POLUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: XAUTUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: PAXGUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: PUMPUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: CKBUSDT | long | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: ZAMAUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: WBTCUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: SOLUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: LTCUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: AAVEUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: API3USDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: QNTUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: NOMUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: TIAUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: FILUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: ZECUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: EDENUSDT | long | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: TRXUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: XLMUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: APEUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: BCHUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: XPLUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: ZROUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: SYNUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: ARBUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: RENDERUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: UUSDT | long | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: STRKUSDT | long | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: 1000CHEEMSUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: ASTERUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: LAUSDT | short | 2026-12-10T15:00:00+00:00
+
+duplicate skipped: NMRUSDT | short | 2026-12-10T15:00:00+00:00
+

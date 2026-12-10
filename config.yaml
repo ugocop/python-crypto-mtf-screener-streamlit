@@ -1,0 +1,56 @@
+# Python multi-timeframe crypto screener. Alert-only. No orders.
+source: snapshot
+snapshot_dir: data/snapshot
+universe_size: 100
+stablecoin_bases:
+  - USDC
+  - FDUSD
+  - TUSD
+  - USDP
+  - DAI
+  - BUSD
+  - USD1
+  - PYUSD
+  - RLUSD
+  - BFUSD
+  - EUR
+  - AEUR
+  - EURI
+  - XUSD
+leveraged_suffixes:
+  - UP
+  - DOWN
+  - BULL
+  - BEAR
+timeframes:
+  - 15m
+  - 1h
+  - 4h
+  - 1D
+bars_15m: 500
+bars_1h: 500
+bars_4h: 400
+bars_1d: 400
+ema_htf_len: 200
+ema_pullback_len: 50
+slope_lookback: 5
+rsi_len: 14
+rsi_band_low: 40
+rsi_band_high: 60
+volume_median_len: 20
+volume_mult: 1.5
+min_bars: 250
+weights:
+  htf_1d: 20
+  htf_4h: 20
+  pullback_1h: 15
+  pullback_15m: 10
+  rsi_1h: 10
+  rsi_15m: 5
+  volume_1h: 10
+  volume_15m: 10
+grade_a_min: 75
+grade_b_min: 55
+grade_c_min: 35
+alert_min_grade: B
+output_dir: outputs

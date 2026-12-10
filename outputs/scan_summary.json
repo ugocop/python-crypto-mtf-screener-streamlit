@@ -1,0 +1,24 @@
+{
+  "scan_time": "2026-12-10T15:14:59.999000+00:00",
+  "source": "snapshot",
+  "symbols_total": 100,
+  "symbols_scanned": 71,
+  "insufficient_history": 29,
+  "grade_counts": {
+    "long": {
+      "A": 0,
+      "B": 5,
+      "C": 11,
+      "none": 55
+    },
+    "short": {
+      "A": 23,
+      "B": 27,
+      "C": 13,
+      "none": 8
+    }
+  },
+  "alerts_new": 0,
+  "alerts_duplicate": 54,
+  "alerts_sent": 0
+}
